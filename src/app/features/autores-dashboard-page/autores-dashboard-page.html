@@ -1,0 +1,32 @@
+<div class="dashboard-layout">
+  
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>Autores</h2>
+      <app-search-bar
+      (enviarTermo)="getSearch($event)"></app-search-bar>
+    </div>
+
+    <div class="authors-list">
+
+      @for(autor of filteredAuthors(); track autor.id){
+        <app-autor-card-component 
+        [autor]="autor"
+        (autorId)="getUserId(autor.id)">
+        </app-autor-card-component>
+      } @empty {
+        <div>
+          <span>Não encontramos autores no momento</span>
+        </div>
+      }
+    </div>
+  </aside>
+
+    
+  <main class="main-content">
+    <app-posts-list-component
+    [userId]="userId()"></app-posts-list-component>
+  </main>
+
+</div>

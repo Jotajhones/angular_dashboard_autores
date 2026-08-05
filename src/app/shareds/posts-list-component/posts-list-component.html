@@ -1,0 +1,29 @@
+<div class="posts-container">
+
+  <header class="posts-header">
+    <h2>Publicações do Autor</h2>
+    <p class="posts-subtitle">Selecione um autor ao lado para visualizar os posts.</p>
+  </header>
+
+  <div class="posts-grid">
+
+    @for(post of posts(); track post.id){
+
+    <article class="post-card">
+      <h3 class="post-title">{{post.name}}</h3>
+      <p class="post-body">
+        {{post.body}}
+      </p>
+    </article>
+    } @empty {
+      
+    <article class="post-card">
+      <h3 class="post-title">Sem postagens</h3>
+      <p class="post-body">
+        esse autor não possui postagens ou elas não foram encontradas.
+      </p>
+    </article>
+    }
+
+  </div>
+</div>

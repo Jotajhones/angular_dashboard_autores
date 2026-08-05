@@ -8,7 +8,7 @@ Uma aplicação de uma única página principal (mas com roteamento configurado)
 Requisitos Técnicos Obrigatórios:
 Roteamento: A aplicação deve abrir em / e redirecionar automaticamente para a rota /autores.
 
-Comunicação Pai-Filho e Filho-Pai-Filho:
+Comunicação Pai-Filho e Filho-Pai-Filho: 
 
 Crie um componente pai chamado AutoresDashboard.
 
