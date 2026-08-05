@@ -16,15 +16,13 @@ A aplicação consome a API pública JSONPlaceholder para exibir uma lista de au
 
 1. Certifique-se de ter o [Node.js](https://nodejs.org/) e o [Angular CLI](https://angular.io/cli) instalados em sua máquina.
 2. Clone este repositório:
-   ```bash
-   git clone <url-do-repositorio>
-
+```bash
+   git clone https://github.com/Jotajhones/angular_dashboard_autores.git
 ```
 
 3. Acesse o diretório do projeto:
 ```bash
-cd <nome-do-diretorio>
-
+cd angular_dashboard_autores.git
 ```
 
 4. Instale as dependências do projeto:
